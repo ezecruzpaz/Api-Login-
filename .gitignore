@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# .NET
+bin/
+obj/
+packages/
+*.csproj.user
+
+# Archivos sensibles
+appsettings.Development.json
+appsettings.Production.json
+
+# Logs y temporales
+*.log
+/temp/
